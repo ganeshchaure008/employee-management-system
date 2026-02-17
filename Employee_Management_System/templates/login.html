@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EMS Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script defer src="{{ url_for('static', filename='script.js') }}"></script>
+</head>
+<body class="login-body">
+
+<div class="login-container">
+    <div class="login-card">
+
+        <!-- Minion face -->
+        <div class="minion">
+            <div class="eye">
+                <div class="pupil" id="pupil1"></div>
+            </div>
+            <div class="eye">
+                <div class="pupil" id="pupil2"></div>
+            </div>
+        </div>
+
+        <h2>Employee Login</h2>
+
+        {% if error %}
+        <p class="error">{{ error }}</p>
+        {% endif %}
+
+        <form action="/" method="POST">
+            <div class="input-group">
+                <input type="text" name="username" required>
+                <label>Username</label>
+            </div>
+
+            <div class="input-group">
+                <input type="password" name="password" id="password" required>
+                <label>Password</label>
+            </div>
+
+            <button type="submit" class="login-btn">Login</button>
+        </form>
+
+    </div>
+</div>
+
+</body>
+</html>

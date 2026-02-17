@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Employee</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>Edit Employee</h1>
+
+<div class="form-box">
+    <form method="POST" action="/update/{{ emp[0] }}">
+        <input type="text" name="name" value="{{ emp[1] }}" required>
+        <input type="text" name="department" value="{{ emp[2] }}" required>
+        <input type="text" name="role" value="{{ emp[3] }}" required>
+        <input type="number" name="salary" value="{{ emp[4] }}" required>
+        <button type="submit">Update Employee</button>
+    </form>
+</div>
+<script src="/static/script.js"></script>
+
+</body>
+</html>
